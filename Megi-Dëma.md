@@ -8,7 +8,7 @@ The ideas that I thought would be more interesting and suggested to the group we
 - **_Artwork Gallery_**  
 - **_Ceramic Shop_**  
 
-As for my preferred technologies, I wanted to go with languages, like:  
+As for my preferred technologies, I wanted to go with languages like:  
 - **_HTML_**  
 - **_CSS_**  
 - **_JavaScript_**
