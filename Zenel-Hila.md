@@ -1,1 +1,2 @@
 # Week 1
+This was the first week of the course. It was an introduction from our professors. We were presented with the work and duties we had to do as a team member and also as an individual person. Furthermore, we were told to be separated into groups of two students, so we could be divided later on bigger groups.
