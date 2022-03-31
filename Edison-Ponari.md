@@ -4,4 +4,4 @@ Our team had the first meeting where we discussed our competencies and project i
 
 * a
 
-...* b
+..* b
