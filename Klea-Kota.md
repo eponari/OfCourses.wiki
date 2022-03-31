@@ -1,3 +1,4 @@
+# Week 1
 As we were assigned, our team had the first meeting and we all decided to browse through different ideas that we could find interesting to accomplish. 
 
 **The ideas I thought of were based on research I had already experimented a little bit before with:**   
