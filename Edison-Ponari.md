@@ -2,6 +2,10 @@
 
 Our team had the first meeting where we discussed our competencies and project ideas. 
 
-* Dhimitri Sinjari
+* Edison Ponari
    * Ideas for the project:
-       - Website to help people in need.
+       - Platform of online courses.
+   * Programming skills:
+       - PHP
+       - mySQL
+       - JavaScript
