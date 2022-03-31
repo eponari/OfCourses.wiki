@@ -1,2 +1,11 @@
 # Week 1
-This was the first week of the course. It was an introduction from our professors. We were presented with the work and duties we had to do as a team member and also as an individual person. Furthermore, we were told to be separated into groups of two students, so we could be divided later on bigger groups.
+This is the first week after the teams were divided. The first meeting was held, and everybody shared their ideas and their knowledge.
+* Ideas for the project
+> 1. Hotel Rooms Booking
+> 2. Rental Cars 
+> 3. Food Recommendation/Delivery 
+* Programming Skills:
+> 1. PHP
+> 1. MySQL
+> 1. JavaScript
+> 1. HTML/CSS
