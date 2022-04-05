@@ -1,3 +1,5 @@
+# Week 2
+
 # Week 1
 
 Until our first meeting, we were all assigned to come up with our own ideas and suggestions about what the project topic should be, as well as what preferred technologies we could use.  
