@@ -1,3 +1,5 @@
+# Week 2
+
 # Week 1
 As we were assigned, our team had the first meeting and we all decided to browse through different ideas that we could find interesting to accomplish. 
 
