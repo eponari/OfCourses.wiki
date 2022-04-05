@@ -1,3 +1,5 @@
+# Week 2
+
 # Week 1
 This is the first week after the teams were divided. The first meeting was held, and everybody shared their ideas and their knowledge.
 * Ideas for the project
