@@ -1,3 +1,5 @@
+# Week 2
+
 # Week 1
 
 This week we discussed in general terms what we were going to do as a project. We were indecisive at first because we couldn't choose if we were going to make an online course website or a delivery one. The initial ideas I gave, was a sort of management system for a company where workers post tasks that they needed help with and the IT workers took on those tasks to complete them. However there was another management system idea given so it did not make much difference which one would we pick. The second idea was a card game but this was a bit out of our reach as the whole project would end up being made by a couple of student and there would not be much for the others to do. Taking these into account, I voted for the online courses and in the end, that idea triumphed. I was then assigned to work on the back end of the project, mainly with the database and/or php. When it came down to what we were going to name the website, I came up with a punny name at it quicky caught up. Lastly I began writing this weekly report and here we are.
