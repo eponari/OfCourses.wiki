@@ -1,12 +1,26 @@
 # Week 2
 
-This week our team separated the roles that each member will have in the project.
+This week our team assigned the roles and responsibilities that each member will have in the project.
 
 The respective members for each role are:
 
-* Captain: Edison Ponari
-* Editor: Dhimitri Sinjari
-* Client Representative: Megi Dëma
+* Captain
+  - Member: Edison Ponari
+  - Responsibilities:
+    - Define concrete tasks that will be assigned to the responsible member.
+    - Schedule weekly team meetings and the agenda for the meetings.
+    - Contact the instructor about the progress of the project and communicate the feedback given to the rest of the team.
+* Editor
+  - Member: Dhimitri Sinjari
+  - Responsibilities:
+    - Record the ideas given, decisions made, and tasks assigned during weekly team meetings.
+    - Take care of correct expression of ideas and grammar errors.
+* Client Representative
+  - Member: Megi Dëma
+  - Responsibilities:
+    - Coordinate meetings with customers.
+    - Extract requirements from customer stories.
+    - Take feedback from the customer about the project progression.
 * Tester: Frenki Ruçi, Zenel Hila
 * Researcher: Klea Kota
 * Repo master: Edison Ponari
