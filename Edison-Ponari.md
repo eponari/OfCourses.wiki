@@ -87,3 +87,56 @@ Our team had the first meeting where we discussed our competencies and project i
        - mySQL
 
 Each member listed their own ideas and competencies.
+
+* Dhimitri Sinjari
+   * Ideas for the project:
+       - Videogame.
+       - Issue Management System.
+
+   * Technologies to be used:
+       - mySQL
+       - PHP
+
+* Frenki Ruçi
+   * Ideas for the project:
+       - Car Rental Management System.
+       - Community Helping Website.
+
+   * Technologies to be used:
+       - HTML
+       - CSS
+       - JavaScript
+
+* Klea Kota
+   * Ideas for the project:
+     - Coffee Shop.
+     - Library Management System.
+     - Record Discs Shop.
+
+   * Technologies to be used:
+       - HTML
+       - CSS
+       - JavaScript
+
+* Megi Dëma
+   * Ideas for the project:
+     - Blood Donation Clinic
+     - Music Record Store
+     - Artwork Gallery
+
+   * Technologies to be used:
+       - HTML
+       - CSS
+       - JavaScript
+
+* Zenel Hila
+   * Ideas for the project:
+     - Hotel Rooms Booking
+     - Rental Cars
+     - Food Recommendation/Delivery
+
+   * Technologies to be used:
+       - PHP
+       - mySQL
+       - JavaScript
+       - HTML/CSS
