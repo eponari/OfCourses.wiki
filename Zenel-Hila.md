@@ -1,4 +1,15 @@
 # Week 2
+In the second week, we discussed our weaknesses and strengths, so we could divide the duties and jobs among us. I was given:
+1. Tester
+> * create test cases 
+> * check the functional requirements (pages, functions of each user)
+> * check the non-functional requirements (security, clarity, looks)
+> * give feed-back to the development team
+
+1. Pessimist
+> * challenges the ideas of the group
+> * advocate for stability and security
+> * look at risks on changes purposed
 
 # Week 1
 This is the first week after the teams were divided. The first meeting was held, and everybody shared their ideas and their knowledge.
