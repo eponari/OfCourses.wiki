@@ -6,7 +6,7 @@ In the second week, we discussed our weaknesses and strengths, so we could divid
 > * check the non-functional requirements (security, clarity, looks)
 > * give feed-back to the development team
 
-1. Pessimist
+2. Pessimist
 > * challenges the ideas of the group
 > * advocate for stability and security
 > * look at risks on changes purposed
