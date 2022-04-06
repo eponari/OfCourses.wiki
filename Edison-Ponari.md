@@ -38,7 +38,7 @@ The respective members for each role are:
     - Looks into the possible technologies that could solve problems the group could encounter along the way.
     - Takes into consideration the competencies of each team member when making a decision.
 
-* Repo master: Edison Ponari
+* Repo master
   - Member: Edison Ponari
   - Responsibilities:
     - Helps every team member set up their GitHub accounts.
@@ -59,7 +59,7 @@ The respective members for each role are:
      - Advocates for stability and security.
      - Looks at risks of changes purposed.
 
-* Analyst: Edison Ponari, Megi Dëma
+* Analyst
   - Members: Edison Ponari, Megi Dëma
   - Responsibilities:
      - Analyzes the risk-reward factor for each change and feature added.
