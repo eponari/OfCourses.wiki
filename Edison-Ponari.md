@@ -21,7 +21,13 @@ The respective members for each role are:
     - Coordinate meetings with customers.
     - Extract requirements from customer stories.
     - Take feedback from the customer about the project progression.
-* Tester: Frenki Ruçi, Zenel Hila
+* Tester
+  - Members: Frenki Ruçi, Zenel Hila
+  - Responsibilities:
+    - create test cases. 
+    - check the functional requirements (pages, functions of each user).
+    - check the non-functional requirements (security, clarity, looks).
+    - give feedback to the development team.
 * Researcher: Klea Kota
 * Repo master: Edison Ponari
 * Optimist: Frenki Ruçi, Klea Kota
