@@ -1,4 +1,17 @@
 # Week 2
+For the second meeting, our team discussed how we would proceed with the general layout of the web application design and then after we assigned roles between each other as well. 
+
+I was assigned the roles as Researcher and Optimist. Below I have explained each of their duties as well. 
+
+**Researcher:**  
+_1. Researching and gathering information about different libraries of chosen languages._  
+_2. Making sure that every member of the group works with a language they have experience in._  
+_3. Takes into consideration the capabilities of every member and assigns certain technologies for them to use._  
+
+**Optimist:**   
+_1. Spread cheerfulness to the members._  
+_2. Advocate for new changes and features regarding the application._  
+_3. Looks out for possible advantages and rewards of these changes._  
 
 # Week 1
 As we were assigned, our team had the first meeting and we all decided to browse through different ideas that we could find interesting to accomplish. 
