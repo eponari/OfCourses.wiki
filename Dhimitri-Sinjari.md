@@ -1,5 +1,10 @@
 # Week 2
 
+    We discussed the responsibilities and tasks that would be assigned for each member. We also went briefly on the methods we were going to implement on the project and we made a sketch of how the site/app would look like. For each option we came up with our ideal look for each page on pen and paper. Basically a drawing of the prototype. 
+   For each role namely captain, editor, client representative, tester, researcher, optimist. Pessimist and analyst, we discussed the responsibilities and duties that these roles would come with.
+   I was named reporter and pessimist so excluding the programing part, my duties will consist of recording the ideas given, decisions made, and tasks assigned during weekly team meetings and taking care of the weekly report both grammatically and consistent to the actual meetings. 
+  I also gave my share of ideas for the mechanics, look and functionality of the final project product.
+ 
 # Week 1
 
 This week we discussed in general terms what we were going to do as a project. We were indecisive at first because we couldn't choose if we were going to make an online course website or a delivery one. The initial ideas I gave, was a sort of management system for a company where workers post tasks that they needed help with and the IT workers took on those tasks to complete them. However there was another management system idea given so it did not make much difference which one would we pick. The second idea was a card game but this was a bit out of our reach as the whole project would end up being made by a couple of student and there would not be much for the others to do. Taking these into account, I voted for the online courses and in the end, that idea triumphed. I was then assigned to work on the back end of the project, mainly with the database and/or php. When it came down to what we were going to name the website, I came up with a punny name at it quicky caught up. Lastly I began writing this weekly report and here we are.
