@@ -1,8 +1,10 @@
 # Week 2
 
 This week, as we gathered up for the second meeting, we discussed how to divide the roles for each member. Everybody chose the role they thought was right for them. I personally was assigned to be the Tester(in group of two with Zenel) and Optimist(in group of two with Klea).
+
 Here, I am explaining a brief list of the things each role has:
 Some of the responsibilites as ‘Tester’:
+
 •Creates test cases.
 •Checks the functional
 requirements (pages, functions of
@@ -14,6 +16,7 @@ looks).
 development team.
 
 Some of the responsibilities as ‘Optimist’:
+
 •Encourages the group.
 •Advocates for wanting changes
 and new features.
