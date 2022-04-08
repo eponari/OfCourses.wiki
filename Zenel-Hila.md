@@ -1,5 +1,5 @@
 # Week 2
-In the second week, we discussed our weaknesses and strengths, so we could divide the duties and jobs among us. I was given:
+In the second week, we discussed our weaknesses and strengths, so we could divide the duties and jobs among us. My roles will be:
 1. Tester
 > * create test cases 
 > * check the functional requirements (pages, functions of each user)
