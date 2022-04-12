@@ -1,3 +1,5 @@
+# Week 3
+
 # Week 2
 
 In our second meeting, we discussed about the roles for each member. Everyone just chose what they thought were best suited for.  
