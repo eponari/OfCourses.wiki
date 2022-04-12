@@ -1,3 +1,5 @@
+# Week 3
+
 # Week 2
 
 This week our team assigned the roles and responsibilities that each member will have in the project.
