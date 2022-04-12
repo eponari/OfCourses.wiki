@@ -1,3 +1,5 @@
+# Week 3
+
 # Week 2
 In the second week, we discussed our weaknesses and strengths, so we could divide the duties and jobs among us. My roles will be:
 1. Tester
