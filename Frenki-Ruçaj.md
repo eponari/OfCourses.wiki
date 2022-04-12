@@ -1,3 +1,5 @@
+# Week 3
+
 # Week 2
 
 This week, as we gathered up for the second meeting, we discussed how to divide the roles for each member. Everybody chose the role they thought was right for them. I personally was assigned to be the Tester(in group of two with Zenel) and Optimist(in group of two with Klea).
