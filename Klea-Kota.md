@@ -1,3 +1,5 @@
+# Week 3
+
 # Week 2
 For the second meeting, our team discussed how we would proceed with the general layout of the web application design and then after we assigned roles between each other as well. 
 
