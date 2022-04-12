@@ -1,3 +1,5 @@
+# Week 3
+
 # Week 2
 
     We discussed the responsibilities and tasks that would be assigned for each member. We also went briefly on the methods we were going to implement on the project and we made a sketch of how the site/app would look like. For each option we came up with our ideal look for each page on pen and paper. Basically a drawing of the prototype. 
