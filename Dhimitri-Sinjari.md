@@ -2,10 +2,10 @@
 
 # Week 2
 
-    We discussed the responsibilities and tasks that would be assigned for each member. We also went briefly on the methods we were going to implement on the project and we made a sketch of how the site/app would look like. For each option we came up with our ideal look for each page on pen and paper. Basically a drawing of the prototype. 
-   For each role namely captain, editor, client representative, tester, researcher, optimist. Pessimist and analyst, we discussed the responsibilities and duties that these roles would come with.
-   I was named reporter and pessimist so excluding the programing part, my duties will consist of recording the ideas given, decisions made, and tasks assigned during weekly team meetings and taking care of the weekly report both grammatically and consistent to the actual meetings. 
-  I also gave my share of ideas for the mechanics, look and functionality of the final project product.
+We discussed the responsibilities and tasks that would be assigned for each member. We also went briefly on the methods we were going to implement on the project and we made a sketch of how the site/app would look like. For each option we came up with our ideal look for each page on pen and paper. Basically a drawing of the prototype. 
+For each role namely captain, editor, client representative, tester, researcher, optimist. Pessimist and analyst, we discussed the responsibilities and duties that these roles would come with.
+I was named reporter and pessimist so excluding the programing part, my duties will consist of recording the ideas given, decisions made, and tasks assigned during weekly team meetings and taking care of the weekly report both grammatically and consistent to the actual meetings. 
+I also gave my share of ideas for the mechanics, look and functionality of the final project product.
  
 # Week 1
 
