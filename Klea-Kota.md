@@ -1,4 +1,9 @@
 # Week 3
+In our third meeting, we discussed along with the other members of the group about the progress that each of us have made with the tasks we are given. 
+
+I was assigned the task of creating and building the website model by using Proto.io, along with another member of the group. Both of us managed to create the first page when you enter the website, the second page with the Log In information form, the third page with the Sign up form and the fourth page with the details that a user is going to see on the screen once they click on their Home page. This was what we did for this week until the meeting. 
+
+We plan to continue with this pace so that by the end of the upcoming week, we can be finished with the prototype. 
 
 # Week 2
 For the second meeting, our team discussed how we would proceed with the general layout of the web application design and then after we assigned roles between each other as well. 
