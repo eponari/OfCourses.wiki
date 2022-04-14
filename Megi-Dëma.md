@@ -1,5 +1,13 @@
 # Week 3
 
+In our third meeting, we discussed about our progress on each of our tasks. My task was to create the requirements from suggestions of our clients (professors). I was based on their feedback to generate and differentiate between user & system requirements and functional & non-functional requirements.  
+
+My progress so far is having studied the main concepts from the provided slides by our professor. After preparing and organizing these requirements, I have been working on analyzing each of them and discerning the differences for the user - system, functional - nonfunctional requirements and such.  
+
+I will also be covering the Requirements Specification document, of course. I will go through the material and use it as a template to record the progress of our work in the applicable sections. With the guide of these instructions and the checklist offered in the template, I will see to finish it within the week.  
+
+The deadline is this Sunday.
+
 # Week 2
 
 In our second meeting, we discussed about the roles for each member. Everyone just chose what they thought were best suited for.  
