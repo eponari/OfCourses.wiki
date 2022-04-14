@@ -1,5 +1,8 @@
 # Week 3
 
+This week we discussed deadlines for certain work to be done by each member, new features to be added, our work during this week and what we would do for the weeks to come in general terms.
+I did the ER Diagram of the project. As it is still the early stages of our work, there is still things to be added in the coming weeks. I also acted as recorder for the meeting.
+
 # Week 2
 
 We discussed the responsibilities and tasks that would be assigned for each member. We also went briefly on the methods we were going to implement on the project and we made a sketch of how the site/app would look like. For each option we came up with our ideal look for each page on pen and paper. Basically a drawing of the prototype. 
