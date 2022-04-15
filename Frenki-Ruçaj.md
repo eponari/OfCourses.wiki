@@ -11,17 +11,21 @@ Some of the responsibilites as ‘Tester’:
 •Checks the functional
 requirements (pages, functions of
 each user).
+
 •Checks the non-functional
 requirements (security, clarity,
 looks).
+
 •Gives feedback to the
 development team.
 
 Some of the responsibilities as ‘Optimist’:
 
 •Encourages the group.
+
 •Advocates for wanting changes
 and new features.
+
 •Looks at the rewards for the
 changes and added features.
 
