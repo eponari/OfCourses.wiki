@@ -1,4 +1,7 @@
 # Week 3
+In our third meeting, it was discussed the progress that each of us had made, and in what rhythm should we continue. In general, everything went ok and everything was according to plan.
+This week I was assigned to do the Use Cases Diagram, which identifies the actors in every interaction they might have. Firstly, I had to identify the actors, and then by the earlier discussions we had with the group, I defined all the interactions they might have with the program or with other actors. By using Visual Paradigm Online, I sketched a diagram that later on was used by Edison to make the Activity Diagrams.
+It needs a further review from us, and the plan is to finish the given tasks at the end of the week.
 
 # Week 2
 In the second week, we discussed our weaknesses and strengths, so we could divide the duties and jobs among us. My roles will be:
