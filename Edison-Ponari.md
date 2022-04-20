@@ -3,7 +3,7 @@
 During this week, the group made progress in the requirements document, use cases diagrams, activity diagrams, ER diagrams, and prototype. After getting feedback during this week's meeting, I set up some deadlines for the tasks given to them this week.
 
 - Klea and Frenki were assigned the prototype based on sketches made by Megi using Proto.oi. The deadline for them is the end of the following week.
-- Dhimiter was assigned the ER diagram. The initial deadline will be the end of this week but this diagram will be reworked during development according to changes that may be decided later on.
+- Dhimitri was assigned the ER diagram. The initial deadline will be the end of this week but this diagram will be reworked during development according to changes that may be decided later on.
 - Megi was assigned to take user stories from the clients, our professors in this case, and try to generate functional requirements from them. The deadline will be the end of this week.
 - Zenel was assigned the use case diagram using the functional requirements. The deadline for this task will be the end of this week.
 - I was assigned the activity diagrams using use case diagrams created by Zenel. The initial deadline will be this week while refinements will be made during the project according to decisions taken during development.
