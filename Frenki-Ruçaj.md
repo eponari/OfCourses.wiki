@@ -1,3 +1,5 @@
+# Week 4
+
 # Week 3
 In the third meeting, we discussed the progress that each of us has done with the given tasks a week ago. The work I had to do was to create a prototype of the website, based on the sketches that we did in the last meeting. I had to team up with Klea to start building the "OfCourses" model using Proto.io. Both of us started the prototype by creating the first page that everyone will see when entering the website, the second page with the 'Log In' form, that should be filled to have access. The third page was about the 'Sign up' form, to be completed to be a member and the fourth page with the details and personal information that a user can see by clicking on the HomePage. This is what we have done so far, whereby at the end of the week, we should have progressed with the work done.
 Since our deadline to finish this work is by the end of next week, we are going to think about what we can improve for a better prototype, in this way, a better project.
