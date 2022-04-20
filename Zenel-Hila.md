@@ -1,4 +1,6 @@
 # Week 3
+
+# Week 3
 In our third meeting, it was discussed the progress that each of us had made, and in what rhythm should we continue. In general, everything went ok and everything was according to plan.
 
 
