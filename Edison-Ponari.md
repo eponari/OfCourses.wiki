@@ -1,3 +1,5 @@
+# Week 4
+
 # Week 3
 
 During this week, the group made progress in the requirements document, use cases diagrams, activity diagrams, ER diagrams, and prototype. After getting feedback during this week's meeting, I set up some deadlines for the tasks given to them this week.
