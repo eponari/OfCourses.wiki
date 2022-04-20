@@ -35,7 +35,7 @@ The respective members for each role are:
     - Takes feedback from the customer about the project progression.
 
 * Tester
-  - Members: Frenki Ruçi, Zenel Hila
+  - Members: Frenki Ruçaj, Zenel Hila
   - Responsibilities:
     - Creates test cases. 
     - Checks the functional requirements (pages, functions of each user).
