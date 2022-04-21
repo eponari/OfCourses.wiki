@@ -1,4 +1,14 @@
 # Week 4
+This week I continued several discussions with the group members about the updating of the Use Case Diagrams. In the end, I provided a refined Diagram with all the actors and their use cases. Also, I did a general Use Case Diagram to summarize it all. 
+
+
+Along with this task, I worked with the User Scenarios. There were provided real-life examples of how our system can be used and a brief description of the normal flow of events and wrong things that can go wrong.
+
+For the next task, I was assigned with Dhimitri in a subgroup to work with the Use Case Tables. Both of us worked with the format file that professor Ari provided. All the cases that might happen were provided in well-structured tables.
+
+At the beginning of the next week, further discussions will decide the upcoming tasks for each of us.
+
+
 
 # Week 3
 In our third meeting, it was discussed the progress that each of us had made, and in what rhythm should we continue. In general, everything went ok and everything was according to plan.
