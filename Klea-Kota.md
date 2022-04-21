@@ -1,4 +1,7 @@
 # Week 4
+For the fourth meeting of our team, we talked about the finished tasks and how far along we had moved with each of our assignments. 
+
+Regarding the prototype, we have made a lot of progress. I worked on adding a few more options and editing some of the pages along with another co-member. We went through the sections of creating the Professor profile just as we had done with the Student profile and also added the course options along with the thought out grading system. We decided to work on each of the pages and finish them by the end of this week and then before handing it in, go through the details once more to see if we can edit anything else that might have been missed. Until the other week, we will for sure be finished and be able to present the prototype and discuss it with the other team members too.
 
 # Week 3
 In our third meeting, we discussed along with the other members of the group about the progress that each of us have made with the tasks we are given. 
