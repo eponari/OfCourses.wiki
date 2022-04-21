@@ -1,5 +1,12 @@
 # Week 4
 
+This week we discussed the progress with our tasks. Mine had to do with the requirement specification document. Last Sunday I finished working on the functional requirements as well as the executive summary and product description sections. And we decided to leave the non-functionals for this week.  
+
+We split the nonfunctional requirements between two members this time. I was to deal with the organizational, external and domain requirements, whereas Edison took everything under the product requirements section. We were both able to finish them within the week. At this rate the document will be ready pretty soon.  
+
+We will discuss further as to what we have to do next week and what tasks to continue with. 
+
+
 # Week 3
 
 In our third meeting, we discussed about our progress on each of our tasks. My task was to create the requirements from suggestions of our clients (professors). I was based on their feedback to generate and differentiate between user & system requirements and functional & non-functional requirements.  
