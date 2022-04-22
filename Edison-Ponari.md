@@ -1,5 +1,12 @@
 # Week 4
 
+This week, the group has finished user scenerios, use cases, use case tables and non functional requirments.
+
+- Klea and Frenki finished with the prototype this week.
+- Dhimitri and Zenel have finished use case diagrams, use case tables and user diagrams.
+- I have dealt with the product requirments of the non-functional requirements.
+- Megi Dema did the organizational, external and domain requirements.
+
 # Week 3
 
 During this week, the group made progress in the requirements document, use cases diagrams, activity diagrams, ER diagrams, and prototype. After getting feedback during this week's meeting, I set up some deadlines for the tasks given to them this week.
