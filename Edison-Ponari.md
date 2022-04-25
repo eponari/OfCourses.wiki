@@ -10,6 +10,7 @@ This week, the group has finished user scenarios, use cases, use case tables, an
 .
 - I have dealt with the product requirements of the non-functional requirements. 
 - Megi Dema did the organizational, external, and domain requirements. The link to the directory of Megi's and my work is ["Non-Functional Requirments"](https://github.com/eponari/OfCourses/blob/main/Documentation/Requirements.pdf)
+.
 
 # Week 3
 
