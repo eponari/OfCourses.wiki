@@ -1,11 +1,11 @@
 # Week 4
 
-This week, the group has finished user scenerios, use cases, use case tables and non functional requirments.
+This week, the group has finished user scenarios, use cases, use case tables, and non-functional requirements.
 
-- Klea and Frenki finished with the prototype this week.
-- Dhimitri and Zenel have finished use case diagrams, use case tables and user diagrams.
-- I have dealt with the product requirments of the non-functional requirements.
-- Megi Dema did the organizational, external and domain requirements.
+- Klea and Frenki finished with the prototype this week. The files are upload in the directory ["Prototype"] .(https://github.com/eponari/OfCourses/tree/main/Prototype)
+- Dhimitri and Zenel have finished use case diagrams, use case tables, and user diagrams.
+- I have dealt with the product requirements of the non-functional requirements.
+- Megi Dema did the organizational, external, and domain requirements.
 
 # Week 3
 
