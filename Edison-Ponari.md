@@ -2,9 +2,12 @@
 
 This week, the group has finished user scenarios, use cases, use case tables, and non-functional requirements.
 
-- Klea and Frenki finished with the prototype this week. The files are upload in the directory ["Prototype"](https://github.com/eponari/OfCourses/tree/main/Prototype)
+- Klea and Frenki finished with the prototype this week. The images of the prototype are uploaded in the directory ["Prototype"](https://github.com/eponari/OfCourses/tree/main/Prototype)
+. 
+- Dhimitri and Zenel have finished use case diagrams, use case tables, and user scenarios. Their work can be found in the directories ["Use Case Diagrams"](https://github.com/eponari/OfCourses/tree/main/Diagrams/Use%20Case%20Diagrams)
+, ["User Case Tables"](https://github.com/eponari/OfCourses/blob/main/Diagrams/Use%20Case%20Diagrams/Use%20Case%20Tables.pdf)
+, and ["User Scenarios"](https://github.com/eponari/OfCourses/blob/main/Documentation/Requirements.pdf)
 .
-- Dhimitri and Zenel have finished use case diagrams, use case tables, and user diagrams.
 - I have dealt with the product requirements of the non-functional requirements.
 - Megi Dema did the organizational, external, and domain requirements.
 
