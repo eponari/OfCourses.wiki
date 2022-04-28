@@ -1,4 +1,7 @@
 # Week 5
+This week we had our fifth meeting with the group where we discussed the new tasks each of us were going to be working with. We were separated into duos of two members and assigned a task to develop together.
+
+Along with my fellow duo member, we were assigned Swimlane Diagrams. After firstly talking to each other about it and exchanging ideas, we looked up information we could learn and include in our own techniques. Then we decided to base off of the examples that we were given on the Github repository as our leading diagrams and after carefully studying them individually, we agreed to update each other again on the progress we have made which will also be reported during the upcoming week too.
 
 # Week 4
 For the fourth meeting of our team, we talked about the finished tasks and how far along we had moved with each of our assignments. 
