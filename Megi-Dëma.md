@@ -1,3 +1,12 @@
+# Week 5
+
+During this week, we all had to start working on different types of diagrams. For these tasks we each got paired up with another teammate to work on them together. My teammate this time is Frenki, and our task involves Data Flow Diagrams (DFD). 
+
+My progress so far is having looked through and studied all of the relevant slides from the lecture 6 about Modeling. I have been getting familiar with the concept and purpose of these diagrams from online resources as well, and have started working on the context level diagram or level zero.
+
+We also divided the workload for our task accordingly. We will keep making progress throughout the week and finish them as soon as we get the chance.
+
+
 # Week 4
 
 This week we discussed the progress with our tasks. Mine had to do with the requirement specification document. Last Sunday I finished working on the functional requirements as well as the executive summary and product description sections. And we decided to leave the non-functionals for this week.  
