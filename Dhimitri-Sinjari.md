@@ -1,5 +1,8 @@
 # Week 5
 
+This week we discussed about the progress of each member on our tasks, we discussed what tasks would be given next week, we set up deadlines for the tasks we had already taken and we talked about when we will start to code our course site. 
+Personally this week I worked on with swimlane diagrams. I will have finished my task by Sunday as it was my deadline. On this task I am currently working together with mrs. Kota.
+
 # Week 4
 This week we discussed each member's weekly work, details about specific work for each member, in my case we discussed use case diagrams and issues or things to be added in each member's assignments, even though we did not face that many issues this week. I was assigned this task together with mr.Hila. For next week we will work on use case scenarios which is directly linked to the assignment we had for this week.
 So as previously mentioned I worked on Use Case Diagrams with mr.Hila. 
