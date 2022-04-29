@@ -3,11 +3,11 @@
 
 This week, the group continued with the upcoming duties. We were divided into three subgroups with two members each. The tasks are DataFlow Diagram, State Diagram, and Swimlane Diagrams.
 
--Frenki and Megi are working with the DataFlow Diagrams, which are uploaded in the directory ["DataFlow Diagrams(DFD)"](https://github.com/eponari/OfCourses/tree/main/Diagrams/DataFlow%20Diagrams%20(DFD))
+- Frenki and Megi are working with the DataFlow Diagrams, which are uploaded in the directory ["DataFlow Diagrams(DFD)"](https://github.com/eponari/OfCourses/tree/main/Diagrams/DataFlow%20Diagrams%20(DFD))
 .
--Dhimitri and Klea are working with the Swimlane Diagrams, which are uploaded in the directory ["Swimlane Diagrams"] (https://github.com/eponari/OfCourses/tree/main/Diagrams/Swimlane%20Diagrams)
+- Dhimitri and Klea are working with the Swimlane Diagrams, which are uploaded in the directory ["Swimlane Diagrams"] (https://github.com/eponari/OfCourses/tree/main/Diagrams/Swimlane%20Diagrams)
 .
--Me and Zenel are currently working with the State Diagrams, which are in the directory ["State Diagrams"] (https://github.com/eponari/OfCourses/tree/main/Diagrams/State%20Diagrams)
+- Me and Zenel are currently working with the State Diagrams, which are in the directory ["State Diagrams"] (https://github.com/eponari/OfCourses/tree/main/Diagrams/State%20Diagrams)
 .
 It is expected that this week these diagrams will be finished. In the next meeting will be decided about the following tasks.
 
