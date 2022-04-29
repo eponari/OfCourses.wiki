@@ -2,7 +2,7 @@
 During this week, the fifth meeting was held with the group. New topics and diagrams were presented to us. Since this week was a bit busy with diagrams, we decided to split up into groups of two.
 
 
-After studying each type of diagram, it was decided that I will work with Edison on State Diagrams. After doing the proper research on the slides of Lecture 6 and UML2, and furthermore, examples from the Github repository of testep, we divided the work and started working on them. It was decided to work on LucidChart. We are still in process of doing so, and it is expected to finish at the end of this week.
+After studying each type of diagram, it was decided that I will work with Edison on State Diagrams. Later, we started doing the proper research on the slides of Lecture 6 and UML2, and furthermore, examples from the Github repository of testep. We divided the sub-tasks and started working on them. It was determined to work on LucidChart. We are still in process of doing so, and it is expected to finish at the end of this week.
 
 
 In the next meeting that will be held, we anticipate reviewing the job done by each of us. 
