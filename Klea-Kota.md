@@ -1,5 +1,5 @@
 # Week 6
-This week, after the meeting with the group, I reported that I had finished working with last week's assignment. The leader decided to give us new tasks and separated us into different groups of three. My group has to work with Sequence Diagrams.
+This week, after the meeting with the group, I reported that I had finished working with last week's assignment, which was Swimlane Diagrams. I uploaded everything in the repositories and my specific work was with the Professor diagrams. The leader decided to give us new tasks and separated us into different groups of three. My group has to work with Sequence Diagrams.
 
 The plan is to keep working as much as we can this week, keeping in mind the timetable for midterm exams as well and then discuss again on what kind of progress each of us have made, so that we can combine our work together and finish the task successfully.
 
