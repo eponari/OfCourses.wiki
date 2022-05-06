@@ -1,3 +1,11 @@
+# Week 6
+
+This week we just continued with our tasks from last time. My task involved the Data Flow Diagrams (DFDs).  
+
+I finished Level 0 and Level 1 for end users: professor and guest. I have uploaded my progress so far on our GitHub repository as well. This week we just had to carry on with our progress for Level 2, however we won't finish anything for the time being as midterm exams are coming up the following week.  
+
+So, we will pick up where we left off the week after exams and finish Level 2 and possibly Level 3 if we decide to add yet another level to the diagrams.
+
 # Week 5
 
 During this week, we all had to start working on different types of diagrams. For these tasks we each got paired up with another teammate to work on them together. My teammate this time is Frenki, and our task involves Data Flow Diagrams (DFD). 
