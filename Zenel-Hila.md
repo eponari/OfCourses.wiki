@@ -1,3 +1,9 @@
+# Week 6
+This week, we had the meeting as usual. All of the team members had finished the given tasks. I concluded the State Diagrams in cooperation with Edison. The diagrams were successfully uploaded to the Github repository.
+
+Further tasks were split up and it was determined to be divided into two groups of three. Along with Edison and Klea, I will do the Sequence Diagrams. Since it will be the midterm week in a few days, it was scheduled to finish this task at the end of the other week, leaving us with plenty of time to study and fulfill the task also.
+
+In the further weeks, another meeting will be held to discuss how things are going.
 # Week 5
 During this week, the fifth meeting was held with the group. New topics and diagrams were presented to us. Since this week was a bit busy with diagrams, we decided to split up into groups of two.
 
