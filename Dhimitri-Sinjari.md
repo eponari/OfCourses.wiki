@@ -1,3 +1,7 @@
+# Week 6
+
+As in previous meetings we discussed about the tasks progress of each member for the previous week's tasks. Then we set new ones for this sixth week and the deadlines for each of them. This week's deadlines were set 3 weeks from now as we're in the midterm period currently. For this tasks I was given General diagrams and level 0, then in the coming weeks we will finish level 1 and 2. I will complete this task together with mr. Rucaj and mrs. Dëma. All in all the meeting was short as we did not have any issues with the previous tasks and the coming one was understood by the members of our group.
+
 # Week 5
 
 This week we discussed about the progress of each member on our tasks, we discussed what tasks would be given next week, we set up deadlines for the tasks we had already taken and we talked about when we will start to code our course site. 
