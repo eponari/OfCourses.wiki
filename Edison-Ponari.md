@@ -1,3 +1,11 @@
+# Week 6
+
+This week, the group had finished all the given tasks. The next tasks will be done by dividing into two groups with 3 members each. 
+- Dhimitri, Frenki, and Megi will do the DataFlow Diagram, level 2 since levels 0 and 1 were finished this week.
+- I, Klea, and Zenel will deal with the Sequence Diagram.
+
+Since the midterms will take place next week, I gave more time for these tasks. Later, further discussions will take place and decide how the work is going.
+
 # Week 5
 
 
