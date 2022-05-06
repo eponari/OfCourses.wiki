@@ -1,3 +1,8 @@
+# Week 6
+This week, after the meeting with the group, I reported that I had finished working with last week's assignment. The leader decided to give us new tasks and separated us into different groups of three. My group has to work with Sequence Diagrams.
+
+The plan is to keep working as much as we can this week, keeping in mind the timetable for midterm exams as well and then discuss again on what kind of progress each of us have made, so that we can combine our work together and finish the task successfully.
+
 # Week 5
 This week we had our fifth meeting with the group where we discussed the new tasks each of us were going to be working with. We were separated into duos of two members and assigned a task to develop together.
 
