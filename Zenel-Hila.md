@@ -1,3 +1,11 @@
+# Week 7
+This was the week after the midterm exams and understandably we were a bit tired. During the meeting, we discussed the tasks partitioned and how we had progressed. My last task was to draw Sequence Diagrams for the project. 
+
+Alongside my teammates, Edison and Klea, we finished the Sequence Diagrams. Firstly, we studied what the Sequence Diagram was and how it worked. Then we 
+analyzed our project and decided how many diagrams would they be. Afterward, we tried to split them up between us. I did the 'Manage Courses' Sequence Diagram and 'Q&A's' Sequence Diagram. The diagrams were done by using LucidChart diagramming application.
+
+In the next few days, the new tasks are expected to be divided by the team leader and we will decide how the work will continue.
+
 # Week 6
 This week, we had the meeting as usual. All of the team members had finished the given tasks. I concluded the State Diagrams in cooperation with Edison. The diagrams were successfully uploaded to the Github repository.
 
