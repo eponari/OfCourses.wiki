@@ -1,10 +1,17 @@
+# Week 7
+
+This week's task for me, Frenki and Dhimitri was to finish Level 2 of DF diagrams. We discussed our progress together and managed to consult with each other on the concept of this final level.  
+Now that we are done with these diagrams, we are going to continue with the coding tasks next week. I am in the Front-End team along with Klea and Frenki. We each have to work on two tasks each. I am going to deal with the login and the professor landing page.  
+
+
 # Week 6
 
 This week we just continued with our tasks from last time. My task involved the Data Flow Diagrams (DFDs).  
 
 I finished Level 0 and Level 1 for end users: professor and guest. I have uploaded my progress so far on our GitHub repository as well. This week we just had to carry on with our progress for Level 2, however we won't finish anything for the time being as midterm exams are coming up the following week.  
 
-So, we will pick up where we left off the week after exams and finish Level 2 and possibly Level 3 if we decide to add yet another level to the diagrams.
+So, we will pick up where we left off the week after exams and finish the final level.
+
 
 # Week 5
 
