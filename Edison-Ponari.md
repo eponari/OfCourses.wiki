@@ -33,10 +33,10 @@ The tasks mentioned in week 6 have been fulfilled. For the next weeks we have se
 
 ### 10 june:
 
-Frontend Tasks:
+#### Frontend Tasks:
 - Redo tasks assigned previously to ensure quality.
 
-Backend Tasks:
+#### Backend Tasks:
 - Program Student subpages.(main page: selectable courses, myCourses,coursePage(includes Q&a),submit homework)
 - Program Professor subpages.(myCourses, create course, manage course,create homework/material, Q&a)
 - Program Administator subpages.(approve courses, approve profiles)
