@@ -1,9 +1,9 @@
 # Week 7
 The tasks mentioned in week 6 have been fulfilled. For the next weeks we have setup these deadlines for the coding tasks:
 
-27 may:
+### 27 may:
 
-Frontend Tasks:
+#### Frontend Tasks:
 - create index page(all courses).
 - create login page.
 - create signup page.
@@ -11,19 +11,19 @@ Frontend Tasks:
 - create student landing page.
 - create administator page.
 
-Backend page:
+#### Backend page:
 - refine ERD / create database tables.
 - create signup/login functionalities.  
 
-3 june:
+### 3 june:
 
-Frontend Tasks:
+#### Frontend Tasks:
 -Create Student subpages.(main page: selectable courses, myCourses,coursePage(includes Q&a),submit homework)
 -Create Professor subpages.(myCourses, create course, manage course,create homework/material, Q&a)
 -Create Administator subpages.(approve courses, approve profiles)
 -Only 1 profile page.
 
-Backend Tasks:
+#### Backend Tasks:
 - program index page(all courses).
 - program login page.
 - program signup page.
