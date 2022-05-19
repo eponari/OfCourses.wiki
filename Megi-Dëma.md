@@ -1,6 +1,7 @@
 # Week 7
 
 This week's task for me, Frenki and Dhimitri was to finish Level 2 of DF diagrams. We discussed our progress together and managed to consult with each other on the concept of this final level.  
+
 Now that we are done with these diagrams, we are going to continue with the coding tasks next week. I am in the Front-End team along with Klea and Frenki. We each have to work on two tasks each. I am going to deal with the login and the professor landing page.  
 
 
