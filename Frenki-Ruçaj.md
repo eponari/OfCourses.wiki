@@ -1,3 +1,10 @@
+# Week 7
+
+For this time me, Megi and Dhimitri were together in a group. The task was to finish level 2 od DF diagrams before the deadline. We communicated every day with each other to see how everyone is going with its task and in case if somwone needed help. I think that we did a great job together as a team, because the work was done with full commitment and perfection.
+
+Now, we are going to continue with the coding tasks next week. I chose to work with the Front-End part of the project together with Megi and Klea. I am going to work the “Signup” and “Administrator” landing page. 
+
+
 # Week 6
 This week's topic was to continue with the unfinished task from the previous week. We decided to team up a bit differently, in groups of three members in order to work properly and finish the task before the deadline, 2 weeks from now. I had to continue working with Megi and Dhimitri this time. For this task, I was given to continue working with the Data Flow Diagrams (DFD), but this time, to deepen the levels from lvl0 to lvl1, lvl2. The meeting was more about clarifying each other's work, in order not to have issues while working. I have done my task, but I just need to upload it to the respective section.
 
