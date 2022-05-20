@@ -1,3 +1,8 @@
+# Week 7
+
+This week I was tasked together with mr. Ruçaj and mrs. Dëma to work on Data Flow Diagrams (DFD). In the meetings we discussed how our work was going, as we hadn't held a meeting in 2 weeks due to midterm exams. I personally had difficulty at first doing level 2 or Data flow diagrams for Administrators and Students because it had seemed like we covered all areas in level 1 and 0. However I was clarified in the meeting and worked together with mr. Ruçaj to conclude both diagrams in 1. 
+Next week we will start with The coding part of the project. We were divided in a way that for each aspect of the project, there was someone working on the back end and someone on the front end. we were divided in 3 groups of 2 and I was assigned the administrator part with mr. Ruçcaj working on the front end of it.
+
 # Week 6
 
 As in previous meetings we discussed about the tasks progress of each member for the previous week's tasks. Then we set new ones for this sixth week and the deadlines for each of them. This week's deadlines were set 3 weeks from now as we're in the midterm period currently. For this tasks I was given General diagrams and level 0, then in the coming weeks we will finish level 1 and 2. I will complete this task together with mr. Rucaj and mrs. Dëma. All in all the meeting was short as we did not have any issues with the previous tasks and the coming one was understood by the members of our group.
