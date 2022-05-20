@@ -1,3 +1,8 @@
+# Week 7
+For this week, I continued working on the Sequence Diagrams along with Zenel and Edison. I was assigned the Login page diagram and the Administrator Manage Users diagrams. 
+
+After finishing those, at the next meeting we discussed about the progress of the team and determined the new tasks as well. I am in the Front End group along with Megi and Frenki for the coding portion of the project. My task specifically is to deal with the Index page and Student landing page.
+
 # Week 6
 This week, after the meeting with the group, I reported that I had finished working with last week's assignment, which was Swimlane Diagrams. I uploaded everything in the repositories and my specific work was with the Professor diagrams. The leader decided to give us new tasks and separated us into different groups of three. My group has to work with Sequence Diagrams.
 
