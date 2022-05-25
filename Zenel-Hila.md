@@ -1,3 +1,10 @@
+# Week 8
+After the meeting of this week, I was assigned the Collaboration Diagrams, alongside Edison. After that, it was discussed the coding part, and how we would split up and work.
+
+Firstly, we did some research on what the Collaboration Diagram was and how it worked, by reviewing the slides of UML2 and some articles on the Internet. We divided the tasks equally and started working on them. I was given the "ManageInstructors", "Student", and "ManageCourses" diagrams. Again, LucidChart diagramming application was used for making these diagrams.
+
+Later on, it was discussed that I would work on the back-end side of the Student scenarios and cases. I will work with Klea, which will deal with the front-end side of the student scenarios and cases. Further discussions and meetings will decide how the work will flow.
+
 # Week 7
 This was the week after the midterm exams and understandably we were a bit tired. During the meeting, we discussed the tasks partitioned and how we had progressed. My last task was to draw Sequence Diagrams for the project. 
 
