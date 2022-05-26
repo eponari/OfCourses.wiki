@@ -1,3 +1,8 @@
+# Week 8
+In this week's meeting, we discussed with everyone about the new tasks that each of us were assigned. We were given a clearer and more specific explanation to how we were going to progress with our personal and group work. 
+
+Regarding the Front End assignments for this week, Megi, Frenki and I clarified with the other members and between each other what each of us was going to proceed with regarding the source code. I worked on the welcoming index page this week and got feedback also from the other members. We are going to discuss again on how we will continue working with the other coding parts, however I will be focusing on the Student related pages from now on too. 
+
 # Week 7
 For this week, I continued working on the Sequence Diagrams along with Zenel and Edison. I was assigned the Login page diagram and the Administrator Manage Users diagrams. 
 
