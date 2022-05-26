@@ -1,3 +1,11 @@
+# Week 8
+
+At the meeting this week, we discussed the coding tasks for the front- and back-end teams. The first tasks for the front-end team involved the index, login and signup pages, as well as the landing pages for each user (professor, student, admin).  
+
+The ones that I will be working on are the login and professor pages. I already finished the login page and it's also uploaded on our github repository. I am now continuing with the professor landing page. The deadline is this week so I'll be uploading my progress on that, too, soon.  
+
+We will carry on with our work while consulting and coordinating with each other to ensure cohesiveness in our design and layout choices as well. 
+
 # Week 7
 
 This week's task for me, Frenki and Dhimitri was to finish Level 2 of DF diagrams. We discussed our progress together and managed to consult with each other on the concept of this final level.  
