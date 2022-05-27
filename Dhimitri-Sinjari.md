@@ -1,3 +1,8 @@
+# Week 8
+
+This week we began coding. For this week i had to do the login and in the following weeks together with mr. Ruçaj, we will work on the administrator front and back end. For this week, the backend team consising of mr. Hila, mr. Ponari and me had to refine the ERD diagram and program the sign up/login from which I took the latter.
+For next week I will program the administrator page and login page.
+
 # Week 7
 
 This week I was tasked together with mr. Ruçaj and mrs. Dëma to work on Data Flow Diagrams (DFD). In the meetings we discussed how our work was going, as we hadn't held a meeting in 2 weeks due to midterm exams. I personally had difficulty at first doing level 2 or Data flow diagrams for Administrators and Students because it had seemed like we covered all areas in level 1 and 0. However I was clarified in the meeting and worked together with mr. Ruçaj to conclude both diagrams in 1. 
