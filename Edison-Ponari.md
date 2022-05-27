@@ -1,3 +1,12 @@
+# Week 8
+
+- Megi Dema has done the Login Page and is dealing with the Professor welcoming page.
+- Klea Kota has done the Index Page and is dealing with the Student welcoming page.
+- Frenki Rucaj has done the Signup Page and is dealing with the Administrator welcoming page.
+- Edison Ponari has done the ERD refinement and has done the database queries for creating initial tables.
+- Dhimitri Sinjari has done the Login functionality using a controller file.
+- Zenel Hila has done the Signup functionality using a controller file.
+
 # Week 7
 The tasks mentioned in week 6 have been fulfilled. For the next weeks we have setup these deadlines for the coding tasks:
 
