@@ -1,6 +1,10 @@
+# Week 8 
+This week we started coding. Together with Dhimitri, I am doing to front-end part for the signup page and everything about the administrator pages. I have finished most of the work and I am still working on the administrator pages. Dhimitri has finished the login page for the backend part and now he is helping me to finish as soon as possible. Klea and Megi, my colleagues for the front-end part of the project, have done their part and now are beginning with the next week's tasks. 
+We will continue working while communicating and coordinating with every colleague to assure that every task is done as it should be and especially regarding the template and layout being the same. Next week's task is to create the other administrator pages(approve courses, approve profiles).
+
 # Week 7
 
-For this time me, Megi and Dhimitri were together in a group. The task was to finish level 2 od DF diagrams before the deadline. We communicated every day with each other to see how everyone is going with its task and in case if somwone needed help. I think that we did a great job together as a team, because the work was done with full commitment and perfection.
+For this time me, Megi and Dhimitri were together in a group. The task was to finish level 2 of DF diagrams before the deadline. We communicate together every day with each other to see how everyone is going with its task and in case if someone needed help. I think that we did a great job together as a team, because the work was done with full commitment and perfection.
 
 Now, we are going to continue with the coding tasks next week. I chose to work with the Front-End part of the project together with Megi and Klea. I am going to work the “Signup” and “Administrator” landing page. 
 
