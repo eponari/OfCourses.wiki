@@ -1,3 +1,10 @@
+# Week 9
+During this week, the team continued working and processing the coding part. New tasks were assigned to the team, and I was given the Signup functionality.
+
+Firstly, a controller file was created, which will control how the project will behave to external inputs. Then, the coding part started immediately, after the frontend team had finished their job to create a display for the signup page.
+
+In the next meeting, we will discuss the new tasks and divide them among us. 
+
 # Week 8
 After the meeting of this week, I was assigned the Collaboration Diagrams, alongside Edison. After that, it was discussed the coding part, and how we would split up and work.
 
