@@ -1,3 +1,8 @@
+#Week 9
+This week, we continued working on our tasks from the week before. I continued working in the same group with Dhimitri where our job was to finish with the administrator page. I finished working on the welcome page of the administrator. Now, I have to finish the subpages where the administrator approves a course and a profile. I have done some work there and I will finish and upload them before the end of the week. 
+In these subpages, I have included the part where a professor asks to begin a new course and the administrator decides about it. Should continue with these, in order to finish as soon as possible. 
+We will keep going with other coding tasks and in the next week's meeting, we will discuss each one's progress and if there is something that we can improve for a better output of the project. 
+
 # Week 8 
 This week we started coding. Together with Dhimitri, I am doing to front-end part for the signup page and everything about the administrator pages. I have finished most of the work and I am still working on the administrator pages. Dhimitri has finished the login page for the backend part and now he is helping me to finish as soon as possible. Klea and Megi, my colleagues for the front-end part of the project, have done their part and now are beginning with the next week's tasks. 
 We will continue working while communicating and coordinating with every colleague to assure that every task is done as it should be and especially regarding the template and layout being the same. Next week's task is to create the other administrator pages(approve courses, approve profiles).
