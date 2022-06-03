@@ -1,3 +1,10 @@
+# Week 9
+
+- Megi Dema is doing the frontend part for the Professor pages and Edison Ponari is adding functionalities to them using PHP.
+- Klea Kota is doing the frontend part for the Student pages and Zenel Hila is adding functionalities to them using PHP.
+- Frenki Rucaj is doing the frontend part for the Administrator pages and Dhimiter Sinjari is adding functionalities to them using PHP.
+- Edison Ponari has done the Class Diagrams.
+
 # Week 8
 
 - Megi Dema has done the Login Page and is dealing with the Professor welcoming page.
