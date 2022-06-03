@@ -1,4 +1,4 @@
-#Week 9
+# Week 9
 
 This week, we continued working on our tasks from the week before. I continued working in the same group with Dhimitri where our job was to finish with the administrator page. I finished working on the welcome page of the administrator. Now, I have to finish the subpages where the administrator approves a course and a profile. I have done some work there and I will finish and upload them before the end of the week. 
 In these subpages, I have included the part where a professor asks to begin a new course and the administrator decides about it. Should continue with these, in order to finish as soon as possible. 
