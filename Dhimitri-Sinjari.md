@@ -1,3 +1,8 @@
+#Week 9
+
+This week we continued working on our coding tasks. Together with mr. Ruçaj we are working on the administrator page. Our tasks have been devided front and back end tasks but we are pretty much working together on the administrator part of the project with the exception of some individual work here and there. 
+I did login functionalities and programed the administrator page. In some instances there have been some things left to improve during the following weeks but with priority given to doing more and improving later, there can be slight changes in the weeks to come.
+
 # Week 8
 
 This week we began coding. For this week i had to do the login and in the following weeks together with mr. Ruçaj, we will work on the administrator front and back end. For this week, the backend team consising of mr. Hila, mr. Ponari and me had to refine the ERD diagram and program the sign up/login from which I took the latter.
