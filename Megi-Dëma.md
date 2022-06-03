@@ -1,3 +1,12 @@
+# Week 9
+
+For this week, the front-end team just had to continue with their coding tasks. Last week I finished the login page as well as the welcome page for the professor. After that, I have been working on the other professor pages.  
+
+So far, the pages for Manage Courses and Ask the Professor (Q&A forum) have been uploaded to github. I am currently working on the page that opens once the professor clicks on a course, so it will include weekly materials, attachments, assignments, student submissions and so on. And later on, the profile page should be added too.  
+
+We'll just keep going with our current coding tasks for now and in the next meeting we will be discussing our progress and upcoming tasks for each of us.
+
+
 # Week 8
 
 At the meeting this week, we discussed the coding tasks for the front- and back-end teams. The first tasks for the front-end team involved the index, login and signup pages, as well as the landing pages for each user (professor, student, admin).  
