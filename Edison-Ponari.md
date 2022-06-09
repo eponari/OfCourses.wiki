@@ -1,9 +1,22 @@
+# Week 10
+
+- Megi Dema has finished the frontend part for the Professor pages and Edison Ponari is adding functionalities to them using PHP to the rest of the pages.
+- Klea Kota has finished the frontend part for the Student pages and Zenel Hila is adding functionalities to them using PHP to the rest of the pages.
+- Frenki Rucaj has finished the frontend part for the Administrator pages and Dhimiter Sinjari is adding functionalities to them using PHP to the rest of the pages.
+- Dhimiter Sinjari has defined the tasks of the project management diagrams.
+- Zenel Hila has created the network notation of the project management tasks.
+- Frenki Rucaj has created the Gantt chart based on the work of Zenel and Dhimiter.
+- Edison Ponari has created the Deployment diagram.
+- Megi Dema has created the Object diagrams.
+- Klea Kota has started to collect the documentation from this repository and create the final documentation.
+
 # Week 9
 
 - Megi Dema is doing the frontend part for the Professor pages and Edison Ponari is adding functionalities to them using PHP.
 - Klea Kota is doing the frontend part for the Student pages and Zenel Hila is adding functionalities to them using PHP.
 - Frenki Rucaj is doing the frontend part for the Administrator pages and Dhimiter Sinjari is adding functionalities to them using PHP.
 - Edison Ponari has done the Class Diagrams.
+- Zenel Hila has done the Collaboration Diagram.
 
 # Week 8
 
