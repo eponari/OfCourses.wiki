@@ -1,3 +1,12 @@
+# Week 10
+
+During the meeting for this week, we discussed our progress and consulted each other about any problems we were facing. We also made our weekly responsibilities clear for each member.  
+
+I have finished my coding tasks regarding the professor pages, as part of the front end team. My remaining task for this week was to work with the object diagram. I am now done with that as well and will soon upload it in our github repository.  
+
+We will discuss further for any other work in the meeting to come. 
+
+
 # Week 9
 
 For this week, the front-end team just had to continue with their coding tasks. Last week I finished the login page as well as the welcome page for the professor. After that, I have been working on the other professor pages.  
