@@ -1,3 +1,10 @@
+# Week 10
+This week, we continued the coding part. The team decided that I will continue with the Student functionalities. 
+
+Since the front-end part of the student pages is finished, my job becomes easier to add the functionalities and edit them. I am doing so by using PHP. Also, another extra task was given to me: to do the network notation of the project management table. By using the SmartDraw website, I did the graph and calculated the earliest and longest time that it might take us to finish the project.
+
+This week I will continue with the coding part, and in the next meeting, we will discuss our progress and make the last changes.
+
 # Week 9
 During this week, the team continued working and processing the coding part. New tasks were assigned to the team, and I was given the Signup functionality.
 
