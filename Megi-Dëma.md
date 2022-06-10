@@ -1,6 +1,6 @@
 # Week 10
 
-During the meeting for this week, we discussed our progress and consulted each other about any problems we were facing. We also made our weekly responsibilities clear for each member.  
+During the meeting for this week, we discussed our progress and communicated together about any problems or uncertainties we had. We also made our weekly responsibilities clear for each member.  
 
 I have finished my coding tasks regarding the professor pages, as part of the front end team. My remaining task for this week was to work with the object diagram. I am now done with that as well and will soon upload it in our github repository.  
 
