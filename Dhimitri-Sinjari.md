@@ -1,10 +1,10 @@
-#Week 10
+# Week 10
 
 This week as we are approaching the business end of the project, my last coding task is to add functionalities to the subpages done by mr. Ruçaj. I am currently working on this very task as the programing of the main page and login functionalities is finished. 
 
 This week I was also tasked with working on the project management diagrams together with mr. Hila and mr. Ruçaj. I defined the tasks of the diagrams, mr. Hila did the network notation of the diagrams and after we were done with our part, mr. Ruçaj created the Gant chart.
 
-#Week 9
+# Week 9
 
 This week we continued working on our coding tasks. Together with mr. Ruçaj we are working on the administrator page. Our tasks have been divided front and back end tasks but we are pretty much working together on the administrator part of the project with the exception of some individual work here and there. 
 
