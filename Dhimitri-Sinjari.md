@@ -1,6 +1,13 @@
+#Week 10
+
+This week as we are approaching the business end of the project, my last coding task is to add functionalities to the subpages done by mr. Ruçaj. I am currently working on this very task as the programing of the main page and login functionalities is finished. 
+
+This week I was also tasked with working on the project management diagrams together with mr. Hila and mr. Ruçaj. I defined the tasks of the diagrams, mr. Hila did the network notation of the diagrams and after we were done with our part, mr. Ruçaj created the Gant chart.
+
 #Week 9
 
-This week we continued working on our coding tasks. Together with mr. Ruçaj we are working on the administrator page. Our tasks have been devided front and back end tasks but we are pretty much working together on the administrator part of the project with the exception of some individual work here and there. 
+This week we continued working on our coding tasks. Together with mr. Ruçaj we are working on the administrator page. Our tasks have been divided front and back end tasks but we are pretty much working together on the administrator part of the project with the exception of some individual work here and there. 
+
 I did login functionalities and programed the administrator page. In some instances there have been some things left to improve during the following weeks but with priority given to doing more and improving later, there can be slight changes in the weeks to come.
 
 # Week 8
@@ -11,6 +18,7 @@ For next week I will program the administrator page and login page.
 # Week 7
 
 This week I was tasked together with mr. Ruçaj and mrs. Dëma to work on Data Flow Diagrams (DFD). In the meetings we discussed how our work was going, as we hadn't held a meeting in 2 weeks due to midterm exams. I personally had difficulty at first doing level 2 or Data flow diagrams for Administrators and Students because it had seemed like we covered all areas in level 1 and 0. However I was clarified in the meeting and worked together with mr. Ruçaj to conclude both diagrams in 1. 
+
 Next week we will start with The coding part of the project. We were divided in a way that for each aspect of the project, there was someone working on the back end and someone on the front end. we were divided in 3 groups of 2 and I was assigned the administrator part with mr. Ruçcaj working on the front end of it.
 
 # Week 6
@@ -20,6 +28,7 @@ As in previous meetings we discussed about the tasks progress of each member for
 # Week 5
 
 This week we discussed about the progress of each member on our tasks, we discussed what tasks would be given next week, we set up deadlines for the tasks we had already taken and we talked about when we will start to code our course site. 
+
 Personally this week I worked on with swimlane diagrams. I will have finished my task by Sunday as it was my deadline. On this task I am currently working together with mrs. Kota. I did the swimlane diagrams for Administrator and Student actions, more specifically for the administrator to delete user profile, validate courses and validate professors and for the student to submit homework, unregister from course and to enroll in a new course. Until this weekend more diagrams will be added.
 
 
@@ -30,12 +39,15 @@ So as previously mentioned I worked on Use Case Diagrams with mr.Hila.
 # Week 3
 
 This week we discussed deadlines for certain work to be done by each member, new features to be added, our work during this week and what we would do for the weeks to come in general terms.
+
 I did the ER Diagram of the project. As it is still the early stages of our work, there is still things to be added in the coming weeks. I also acted as recorder for the meeting.
 
 # Week 2
 
 We discussed the responsibilities and tasks that would be assigned for each member. We also went briefly on the methods we were going to implement on the project and we made a sketch of how the site/app would look like. For each option we came up with our ideal look for each page on pen and paper. Basically a drawing of the prototype. 
+
 For each role namely captain, editor, client representative, tester, researcher, optimist. Pessimist and analyst, we discussed the responsibilities and duties that these roles would come with.
+
 I was named reporter and pessimist so excluding the programing part, my duties will consist of recording the ideas given, decisions made, and tasks assigned during weekly team meetings and taking care of the weekly report both grammatically and consistent to the actual meetings. 
 I also gave my share of ideas for the mechanics, look and functionality of the final project product.
  
