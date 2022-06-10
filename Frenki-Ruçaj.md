@@ -1,5 +1,6 @@
 # Week 10
-As we are coming to the end of the project, this week I finished creating the administrator's subpages. I had some difficulties, but the group helped me without hesitation to finish the coding task. As a new task given, together with Zenel and Dhimitri had to deal with 
+As we are coming to the end of the project, this week I finished creating the administrator's subpages. I had some difficulties, but the group helped me without hesitation to finish the coding task. As a new task given, together with Zenel and Dhimitri had to deal with the project management diagrams. Zenel and Dhimitri had to do the activity network graph and I had to do the Gantt chart, where both of the tasks, created the diagram as a whole one. 
+For the next week, we are going to see the tasks again, in case we need to improve anything for a better output of the project.
 
 # Week 9
 
