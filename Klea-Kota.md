@@ -1,3 +1,8 @@
+# Week 10
+This week, I finished working with the necessary coding scripts for the Front-End part of the project, specifically the Student related pages and uploaded all of them on the respective repository. At the group meeting, we cleared up any topics that were discussed and then talked about the next tasks which we were going to be assigned. 
+
+I was given the assignment of updating the Documentation file regarding the process of the project and in this way, adding all of the newly built diagrams into the Final Document. I already started working with a few diagrams and I will continue over the week to give my update.
+
 # Week 9
 For this week's meeting, we updated each other and the other members on our progress so far. I managed to continue after creating the Index Page, with also the Student Landing Page. And then I also created the Courses page for the students. For the profile page, Edison suggested that  me and Megi should work together to create one profile page for both professors and students. We are going to work on that from now on and give our update again at the upcoming meeting. 
 
