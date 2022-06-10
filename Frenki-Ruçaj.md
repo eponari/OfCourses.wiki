@@ -1,3 +1,6 @@
+# Week 10
+As we are coming to the end of the project, this week I finished creating the administrator's subpages. I had some difficulties, but the group helped me without hesitation to finish the coding task. As a new task given, together with Zenel and Dhimitri had to deal with 
+
 # Week 9
 
 This week, we continued working on our tasks from the week before. I continued working in the same group with Dhimitri where our job was to finish with the administrator page. I finished working on the welcome page of the administrator. Now, I have to finish the subpages where the administrator approves a course and a profile. I have done some work there and I will finish and upload them before the end of the week. 
