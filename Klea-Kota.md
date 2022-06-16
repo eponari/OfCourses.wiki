@@ -24,17 +24,17 @@ The plan is to keep working as much as we can this week, keeping in mind the tim
 # Week 5
 This week we had our fifth meeting with the group where we discussed the new tasks each of us were going to be working with. We were separated into duos of two members and assigned a task to develop together.
 
-Along with my fellow duo member, we were assigned Swimlane Diagrams. After firstly talking to each other about it and exchanging ideas, we looked up information we could learn and include in our own techniques. Then we decided to base off of the examples that we were given on the Github repository as our leading diagrams and after carefully studying them individually, we agreed to update each other again on the progress we have made which will also be reported during the upcoming week too.
+Along with Dhimitri, we were assigned Swimlane Diagrams. After firstly talking to each other about it and exchanging ideas, we looked up information we could learn and include in our own techniques. Then we decided to base off of the examples that we were given on the Github repository as our leading diagrams and after carefully studying them individually, we agreed to update each other again on the progress we have made which will also be reported during the upcoming week too.
 
 # Week 4
 For the fourth meeting of our team, we talked about the finished tasks and how far along we had moved with each of our assignments. 
 
-Regarding the prototype, we have made a lot of progress. I worked on adding a few more options and editing some of the pages along with another co-member. We went through the sections of creating the Professor profile just as we had done with the Student profile and also added the course options along with the thought out grading system. We decided to work on each of the pages and finish them by the end of this week and then before handing it in, go through the details once more to see if we can edit anything else that might have been missed. Until the other week, we will for sure be finished and be able to present the prototype and discuss it with the other team members too.
+Regarding the prototype, we have made a lot of progress. I worked on adding a few more options and editing some of the pages along with Frenki. We went through the sections of creating the Professor profile just as we had done with the Student profile and also added the course options along with the thought out grading system. We decided to work on each of the pages and finish them by the end of this week and then before handing it in, go through the details once more to see if we can edit anything else that might have been missed. Until the other week, we will for sure be finished and be able to present the prototype and discuss it with the other team members too.
 
 # Week 3
 In our third meeting, we discussed along with the other members of the group about the progress that each of us have made with the tasks we are given. 
 
-I was assigned the task of creating and building the website model by using Proto.io, along with another member of the group. Both of us managed to create the first page when you enter the website, the second page with the Log In information form, the third page with the Sign up form and the fourth page with the details that a user is going to see on the screen once they click on their Home page. This was what we did for this week until the meeting. 
+I was assigned the task of creating and building the website model by using Proto.io, along with Frenki. Both of us managed to create the first page when you enter the website, the second page with the Log In information form, the third page with the Sign up form and the fourth page with the details that a user is going to see on the screen once they click on their Home page. This was what we did for this week until the meeting. 
 
 We plan to continue with this pace so that by the end of the upcoming week, we can be finished with the prototype. 
 
